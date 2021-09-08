@@ -28,7 +28,7 @@ The estimation method does not ensure that the most optimal combination is found
 #### Takeaways
 **1.** Could be a useful option to use if inputs grow so large that a more accurate brute force method cannot reach a result in a reasonable amount of time.
 
-**2.** Can not be used for large amounts of input since it would grow slow really fast and the computing power would have to be extremely greate in order to run the algorithm in a reasonable amount of time (aka it doesn't scale well with the problem it is trying to solve).
+**2.** It doesn't reach a 100% accurate result
 
 ## Method of choice
 Since the program must output a 100% accurate result an estimation method cannot be implemented to solve the problem. **Therefore the method of choice is Brute Force**. However the estimation method could be interesting in cases where the brute force method is not applicable, then a decent result from the estimation method would be better than no result from the bruteforce method. This means that there is room for using the brute force method for smaller inputs and the estimation method for larger input sizes if a problem were to arise.
